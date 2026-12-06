@@ -10,11 +10,11 @@
 /* Sketch board in the homepage style. Keep the header rules the same as index.html. */
 :root{color-scheme:light;--bg:#F7F8F5;--ink:#10240f;--font:"Instrument Sans",Helvetica,Arial,sans-serif;--side:clamp(20px,2.5vw,48px);--top:clamp(20px,4.6vh,56px)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--font);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--bg);color:var(--ink);font:clamp(15px,1.1vw,21px)/1.5 var(--font);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .in{max-width:1000px;margin:auto;padding:0 20px}
 a{color:inherit}p{margin:0 0 14px}
 h1,h2{font-weight:400;letter-spacing:-.035em;text-align:center;line-height:1.12;margin:0}
-h1{font-size:clamp(36px,6vw,52px);padding:calc(var(--top) + 84px) 0 10px}h2{font-size:26px;padding:56px 0 12px}
+h1{font-size:clamp(26px,2.3vw,48px);padding:calc(var(--top) + 84px) 0 10px}h2{font-size:26px;padding:56px 0 12px}
 .mid{text-align:center;max-width:36em;margin-inline:auto}
 .brand{position:absolute;top:var(--top);left:var(--side);display:flex;align-items:center;gap:.55em;font-size:clamp(20px,1.55vw,30px);font-weight:500;letter-spacing:-.045em;line-height:1;padding-top:env(safe-area-inset-top,0px)}
 .brand svg{width:.95em;height:1.1em;flex:none}
@@ -28,7 +28,7 @@ h1{font-size:clamp(36px,6vw,52px);padding:calc(var(--top) + 84px) 0 10px}h2{font
 .board svg{display:block;width:100%;max-width:210px;margin:auto;overflow:visible}
 .board path,.board ellipse,.board rect,.board circle{fill:none;stroke:#10240f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .board .g{fill:#cfe3d5}.board text{font:17px var(--font);fill:#10240f}
-.board .pt{border-top:1px solid #aaa;margin:18px -10px 0;padding:18px 10px 0;position:relative;text-align:center;font-size:16px}
+.board .pt{border-top:1px solid #aaa;margin:18px -10px 0;padding:18px 10px 0;position:relative;text-align:center}
 .board .pt::before{content:"";position:absolute;top:-5px;left:calc(50% - 4.5px);width:9px;height:9px;border-radius:50%;background:#555}
 @media(max-width:700px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:400px){.board{grid-template-columns:minmax(0,1fr)}}
@@ -40,6 +40,8 @@ tr.top td{background:#cfe3d5}tr.out td{color:#666}td small{font-size:14px;color:
 .fine{font-size:14px;color:#555;margin-top:10px}
 @media(max-width:640px){.try{grid-template-columns:minmax(0,1fr);gap:16px}}
 footer{padding:48px 0 32px;text-align:center}
+p,td,th,small,label,text,.pt,footer a{letter-spacing:-.02em}
+@media (max-width:760px){body{font-size:16px}h1{font-size:clamp(27px,7.6vw,38px)}}
 </style>
 </head>
 <body>
