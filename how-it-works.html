@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Kiln Works</title>
+<meta name="description" content="How Kiln Labs finds energy materials worth making.">
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Questrial&family=Shadows+Into+Light+Two&display=swap" rel="stylesheet">
+<style>
+/* VOICE a student's project board   IDEA sketch pinned under a title, notes in pen
+   PICTURE one ink drawing of the four steps   COLOUR grey paper, black ink, one green
+   TYPE League Spartan, Questrial, Shadows Into Light Two   LAYOUT one centred column */
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f2f2f1;color:#1d1d1d;font:17px/1.55 Questrial,Arial,sans-serif}
+.in{max-width:1000px;margin:auto;padding:0 20px}
+a{color:inherit}p{margin:0 0 14px}
+h1,h2{font-family:"League Spartan",Arial,sans-serif;text-transform:uppercase;text-align:center;line-height:1;margin:0}
+h1{font-size:clamp(36px,6vw,52px);padding:36px 0 10px}h2{font-size:26px;padding:56px 0 12px}
+.mid{text-align:center;max-width:36em;margin-inline:auto}
+.pen{font-family:"Shadows Into Light Two",cursive}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;padding:12px 0}nav a{padding:8px 0}nav span{display:flex;gap:20px}
+:focus-visible{outline:2px solid #3f7d58;outline-offset:2px}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:20px}
+.board svg{display:block;width:100%;max-width:210px;margin:auto;overflow:visible}
+.board path,.board ellipse,.board rect,.board circle{fill:none;stroke:#1d1d1d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.board .g{fill:#cfe3d5}.board text{font:17px "Shadows Into Light Two",cursive;fill:#1d1d1d}
+.board .pt{border-top:1px solid #aaa;margin:18px -10px 0;padding:18px 10px 0;position:relative;text-align:center;font-size:16px}
+.board .pt::before{content:"";position:absolute;top:-5px;left:calc(50% - 4.5px);width:9px;height:9px;border-radius:50%;background:#555}
+@media(max-width:700px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.board{grid-template-columns:minmax(0,1fr)}}
+.try{display:grid;grid-template-columns:240px minmax(0,1fr);gap:36px;margin-top:18px}
+.s{margin-bottom:8px}.s label{display:block}.s input{width:100%;height:28px;margin:0;accent-color:#3f7d58}.s output{display:none}
+.c{display:flex;align-items:center;gap:10px;min-height:40px}.c input{width:18px;height:18px;accent-color:#3f7d58}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px 6px;border-bottom:1px solid #bbb;font-weight:400}th{border-bottom:2px solid #1d1d1d}td:last-child,th:last-child{text-align:right}
+tr.top td{background:#cfe3d5}tr.out td{color:#666}td small{font-size:14px;color:#555}
+.fine{font-size:14px;color:#555;margin-top:10px}
+@media(max-width:640px){.try{grid-template-columns:minmax(0,1fr);gap:16px}}
+footer{padding:48px 0 32px;text-align:center}
+</style>
+</head>
+<body>
+<div class="in">
+<nav aria-label="Main"><a href="/">Kiln Labs</a><span><a href="/">Home</a><a href="how-it-works.html" aria-current="page">How it works</a></span></nav>
+<main>
+<h1>How it works</h1>
+<p class="mid">You tell Kiln what kind of material you need. It looks through what’s out there and tells you which ones to try making first.</p>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="w"><feTurbulence baseFrequency=".025" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></svg>
+<div class="board">
+ <div><svg viewBox="0 0 200 190" role="img" aria-label="Sketch of a page of requirements"><g filter="url(#w)"><path d="M45 18H135L155 40V172H45Z"/><path d="M135 18V40H155"/><path d="M60 68l6 6 10-13M60 103l6 6 10-13M60 138l6 6 10-13"/></g><text x="86" y="75">cheap</text><text x="86" y="110">nickel</text><text x="86" y="145">lasts</text></svg>
+ <div class="pt">You write down what you need and what matters most.</div></div>
+ <div><svg viewBox="0 0 200 190" role="img" aria-label="Sketch of a database of crystals"><g filter="url(#w)"><ellipse cx="85" cy="38" rx="52" ry="16"/><path d="M33 38V150C33 172 137 172 137 150V38M33 76C33 97 137 97 137 76M33 114C33 135 137 135 137 114"/><circle class="g" cx="142" cy="132" r="27"/><path d="M161 152L184 178"/></g></svg>
+ <div class="pt">Kiln searches open databases, or the files you upload.</div></div>
+ <div><svg viewBox="0 0 200 190" role="img" aria-label="Sketch of a crystal in a beaker wired to a battery"><g filter="url(#w)"><path class="g" d="M42 98H126V160Q126 172 114 172H54Q42 172 42 160Z"/><path d="M36 56H132M42 56V160Q42 172 54 172H114Q126 172 126 160V56"/><path d="M84 112L106 124V148L84 160L62 148V124ZM84 112V136M62 124L84 136L106 124M84 136V160"/><path d="M84 112V24H150V44M140 44H160V92H140ZM145 60H155M150 55V65M145 80H155"/></g></svg>
+ <div class="pt">It checks if each one is stable, and if the best would survive real acid and voltage.</div></div>
+ <div><svg viewBox="0 0 200 190" role="img" aria-label="Sketch of a ranked list with the first one circled"><g filter="url(#w)"><path d="M38 14H162V176H38Z"/><path d="M78 50H145M78 84H136M78 118H126M78 152H116"/><ellipse cx="102" cy="48" rx="76" ry="20" style="stroke:#3f7d58;stroke-width:3"/></g><text x="53" y="56">1</text><text x="53" y="90">2</text><text x="53" y="124">3</text><text x="53" y="158">4</text></svg>
+ <div class="pt">You get a ranked list and a plan for what to test first.</div></div>
+</div>
+
+<h2>Try it</h2>
+<p class="mid">Pretend you make batteries near a nickel mine and need a cathode. Move the sliders and the order changes.</p>
+<div class="try">
+ <div><div id="sl"></div>
+  <label class="c"><input type="checkbox" id="ni" checked>Has to have nickel</label>
+  <label class="c"><input type="checkbox" id="co">No cobalt</label></div>
+ <div><table><thead><tr><th>Material</th><th>Score</th></tr></thead><tbody id="rank"></tbody></table>
+ <p class="fine">This is a small example with textbook energy numbers and rough ratings for the rest. The real platform does a lot more.</p></div>
+</div>
+
+<h2>Where it’s at</h2>
+<p class="mid">The first version works for ten uses, including batteries, hydrogen and solar. In one water-splitting run it went from 400 materials to 10 worth testing, in about three minutes. Up next are ion movement, recipes for making each material, and learning from lab results.</p>
+</main>
+<footer><a href="mailto:hello@kilnlabs.studio">hello@kilnlabs.studio</a></footer>
+</div>
+<script>
+{
+const $=i=>document.getElementById(i);
+// name, formula, Wh/kg, cost, supply, stability (0–1, higher is better), has Ni, has Co
+const M=[["LFP","LiFePO₄",545,.95,.95,.95,0,0],["High-voltage spinel","LiNi₀.₅Mn₁.₅O₄",635,.75,.7,.5,1,0],["NMC 811","LiNi₀.₈Mn₀.₁Co₀.₁O₂",760,.45,.4,.35,1,1],["NMC 622","LiNi₀.₆Mn₀.₂Co₀.₂O₂",665,.4,.35,.5,1,1],["LCO","LiCoO₂",585,.15,.1,.4,0,1],["Sodium layered oxide","NaNi⅓Fe⅓Mn⅓O₂",390,.9,.8,.6,1,0]];
+const P=[["Stores a lot of energy",3],["Cheap",3],["Easy to source",2],["Stable",2]],W=["Ignore","Low","Some","Medium","High","Top"];
+$("sl").innerHTML=P.map(([n,v],i)=>`<div class="s"><label for="p${i}">${n}</label><input type="range" id="p${i}" min="0" max="5" value="${v}"></div>`).join("");
+function draw(){
+  const w=P.map((_,i)=>+$("p"+i).value),t=w.reduce((a,b)=>a+b,0);
+  w.forEach((v,i)=>$("p"+i).setAttribute("aria-valuetext",W[v]));
+  const R=M.map(m=>{const d=[(m[2]-300)/600,m[3],m[4],m[5]];
+    return {m,s:t?Math.exp(d.reduce((a,x,i)=>a+w[i]*Math.log(Math.max(x,.02)),0)/t):0,
+      out:$("ni").checked&&!m[6]?"no nickel":$("co").checked&&m[7]?"has cobalt":""}}).sort((a,b)=>!!a.out-!!b.out||b.s-a.s);
+  $("rank").innerHTML=t?R.map((r,i)=>`<tr class="${r.out?"out":i?"":"top"}"><td>${r.m[0]} <small>${r.m[1]}</small></td><td>${r.out||Math.round(r.s*100)}</td></tr>`).join(""):'<tr><td colspan="2">Turn up at least one slider.</td></tr>';
+}
+document.querySelector(".try").addEventListener("input",draw);draw();
+}
+</script>
+</body>
+</html>
